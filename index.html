@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1ROOFING - 多伦多屋顶工程展示</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+        h1 { color: #667eea; font-size: 2.5em; margin-bottom: 10px; }
+        .subtitle { color: #666; font-size: 1.2em; }
+        .contact-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .contact-info p { margin: 5px 0; color: #666; }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .image-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .image-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .image-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+        .image-info { padding: 20px; }
+        .image-title { font-size: 1.3em; margin-bottom: 10px; color: #333; font-weight: bold; }
+        .image-desc { color: #666; font-size: 0.95em; line-height: 1.5; }
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            background: #667eea;
+            color: white;
+            border-radius: 8px;
+            font-size: 0.85em;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #f0f0f0;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏠 1ROOFING</h1>
+            <p class="subtitle">多伦多屋顶工程展示 - 15 年经验专业施工</p>
+            <div class="contact-info">
+                <p>📞 电话：+1 (647) 321-8888</p>
+                <p>📧 邮箱：1roofingca@gmail.com</p>
+                <p>🌐 网站：www.1roofing.ca</p>
+                <p>📍 地址：29 Redlea Ave, Scarborough, ON</p>
+            </div>
+        </header>
+
+        <div class="gallery">
+            <div class="image-card">
+                <img src="images/1000036413.jpg" alt="屋顶工程">
+                <div class="image-info">
+                    <div class="image-title">屋顶施工实拍</div>
+                    <div class="image-desc">专业屋顶安装，15 年经验保证品质</div>
+                    <span class="badge">施工案例</span>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="images/屋顶工程 -20260323-145428.jpg" alt="屋顶工程">
+                <div class="image-info">
+                    <div class="image-title">屋顶工程实拍</div>
+                    <div class="image-desc">多伦多独立屋屋顶施工记录</div>
+                    <span class="badge">2026-03-23</span>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="images/屋顶工程 - 安装排水沟 -20260323-145530.jpg" alt="排水沟安装">
+                <div class="image-info">
+                    <div class="image-title">排水沟安装</div>
+                    <div class="image-desc">专业排水系统安装，防漏水设计</div>
+                    <span class="badge">排水系统</span>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="images/屋顶维修 - 厕所排气管罩 -20260323-163501.jpg" alt="排气管罩">
+                <div class="image-info">
+                    <div class="image-title">排气管罩安装</div>
+                    <div class="image-desc">细节处理，专业密封防漏</div>
+                    <span class="badge">细节工艺</span>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="images/1ROOFING-Logo.jpg" alt="1ROOFING Logo">
+                <div class="image-info">
+                    <div class="image-title">1ROOFING 品牌</div>
+                    <div class="image-desc">多伦多专业屋顶服务品牌</div>
+                    <span class="badge">品牌标识</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 1ROOFING - 多伦多屋顶专业服务</p>
+            <p>免费估价 | 15 年经验 | 品质保证</p>
+        </footer>
+    </div>
+</body>
+</html>
